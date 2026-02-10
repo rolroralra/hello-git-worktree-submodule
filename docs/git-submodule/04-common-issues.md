@@ -484,3 +484,9 @@ GIT_TRACE=1 git submodule update --init
 - Detached HEAD는 정상이지만 수정 시 주의
 - 항상 Submodule 변경을 메인 프로젝트에 커밋
 - `git submodule status`로 상태 확인 습관화
+
+---
+
+## 문서 네비게이션
+
+← [이전: 고급 사용법](./03-advanced-usage.md)

@@ -597,3 +597,9 @@ git worktree add <path> <branch>
 - 제거는 항상 `git worktree remove`
 - 정기적으로 `git worktree prune`
 - 변경사항은 커밋하고 제거
+
+---
+
+## 문서 네비게이션
+
+← [이전: 고급 사용법](./03-advanced-usage.md)
